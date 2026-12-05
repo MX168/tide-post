@@ -1,0 +1,152 @@
+{
+  "tripo_editor_assets": 55,
+  "materials": {
+    "M_TP_ClockSnail": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_Cuttlefish": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_DispatchBag": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_EchoBell": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_PaperRay": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_PocketCompass": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_ProofCrab": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_SeaTurtle": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_Stamp": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_WatchLedger": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    },
+    "M_TP_WritingDesk": {
+      "base_color": true,
+      "roughness": true,
+      "normal": true
+    }
+  },
+  "meshes": {
+    "SM_TP_ClockSnail": {
+      "lods": 1,
+      "materials": [
+        "M_TP_ClockSnail"
+      ]
+    },
+    "SM_TP_Cuttlefish": {
+      "lods": 1,
+      "materials": [
+        "M_TP_Cuttlefish"
+      ]
+    },
+    "SM_TP_DispatchBag": {
+      "lods": 3,
+      "materials": [
+        "M_TP_DispatchBag"
+      ]
+    },
+    "SM_TP_EchoBell": {
+      "lods": 1,
+      "materials": [
+        "M_TP_EchoBell"
+      ]
+    },
+    "SM_TP_PaperRay": {
+      "lods": 1,
+      "materials": [
+        "M_TP_PaperRay"
+      ]
+    },
+    "SM_TP_PocketCompass": {
+      "lods": 3,
+      "materials": [
+        "M_TP_PocketCompass"
+      ]
+    },
+    "SM_TP_ProofCrab": {
+      "lods": 1,
+      "materials": [
+        "M_TP_ProofCrab"
+      ]
+    },
+    "SM_TP_SeaTurtle": {
+      "lods": 1,
+      "materials": [
+        "M_TP_SeaTurtle"
+      ]
+    },
+    "SM_TP_Stamp": {
+      "lods": 1,
+      "materials": [
+        "M_TP_Stamp"
+      ]
+    },
+    "SM_TP_WatchLedger": {
+      "lods": 3,
+      "materials": [
+        "M_TP_WatchLedger"
+      ]
+    },
+    "SM_TP_WritingDesk": {
+      "lods": 3,
+      "materials": [
+        "M_TP_WritingDesk"
+      ]
+    }
+  },
+  "tables": {
+    "DT_Dialogue": 10,
+    "DT_Nights": 5,
+    "DT_Words": 16,
+    "DT_Records": 16
+  },
+  "caption_keys": [
+    "Rules",
+    "Receive",
+    "Regret",
+    "Safe",
+    "Light",
+    "Accepted",
+    "Feed",
+    "Print",
+    "Stamp",
+    "Air"
+  ],
+  "ui": {
+    "W_CheckCard": true,
+    "W_NightGoal": true,
+    "W_ObserverPanel": true,
+    "BP_SpatialWindowManager": true
+  }
+}
