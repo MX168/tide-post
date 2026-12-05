@@ -1,0 +1,11 @@
+{
+  "source": "SaltAbbey.glb",
+  "mesh": "SM_TP_SaltAbbey",
+  "triangles": 96972,
+  "Blender_dimensions_cm": [
+    1809.48,
+    1960.0,
+    1949.49
+  ],
+  "pivot": "base"
+}
