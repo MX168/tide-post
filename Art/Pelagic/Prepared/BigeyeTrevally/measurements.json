@@ -1,0 +1,11 @@
+{
+  "source": "BigeyeTrevally.glb",
+  "mesh": "SM_TP_BigeyeTrevally",
+  "triangles": 3900,
+  "Blender_dimensions_cm": [
+    40.0,
+    18.48,
+    20.16
+  ],
+  "pivot": "centre"
+}

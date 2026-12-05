@@ -1,0 +1,11 @@
+{
+  "source": "GiantSquid.glb",
+  "mesh": "SM_TP_GiantSquid",
+  "triangles": 21498,
+  "Blender_dimensions_cm": [
+    650.0,
+    118.98,
+    297.08
+  ],
+  "pivot": "centre"
+}

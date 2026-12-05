@@ -1,0 +1,11 @@
+{
+  "source": "GiantReefOctopus.glb",
+  "mesh": "SM_TP_GiantReefOctopus",
+  "triangles": 29500,
+  "Blender_dimensions_cm": [
+    465.0,
+    442.3,
+    103.54
+  ],
+  "pivot": "base"
+}
