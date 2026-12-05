@@ -1,0 +1,11 @@
+{
+  "standalone_objects": 8,
+  "dimensions_cm": [
+    84.4,
+    29.4,
+    64.03
+  ],
+  "embedded_glb_maps": 10,
+  "blend_collision_hulls": 15,
+  "missing_packed_images": []
+}

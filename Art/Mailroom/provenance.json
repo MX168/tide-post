@@ -1,0 +1,20 @@
+{
+  "MailPacket": {
+    "task_id": "3fbcbbd1-4fc3-486a-900e-89c90c77be2c",
+    "source": "MailPacket.png",
+    "artifact": "MailPacket.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "DispatchFolio": {
+    "task_id": "90534810-fd6f-404b-85b5-f3dc128aba4b",
+    "source": "DispatchFolio.png",
+    "artifact": "DispatchFolio.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}

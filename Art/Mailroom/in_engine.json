@@ -1,0 +1,31 @@
+{
+  "case_lod_triangles": [
+    22452,
+    11226,
+    4042
+  ],
+  "packet_lod_triangles": [
+    25366,
+    7102,
+    1902
+  ],
+  "folio_lod_triangles": [
+    25488,
+    7136,
+    1912
+  ],
+  "case_collision_boxes": 15,
+  "packet_collision_boxes": 1,
+  "case_ship_cm": [
+    -263,
+    -120,
+    40
+  ],
+  "solid_reef_actors": 135,
+  "occupied_cells": 7,
+  "source_packet_local_cm": [
+    13.011399269104004,
+    20.399998664855957,
+    8.429522514343262
+  ]
+}

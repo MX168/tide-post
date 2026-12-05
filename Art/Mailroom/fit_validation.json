@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "seven_independent_occupied_cells": [
+    {
+      "label": "NQ Filed packet 01",
+      "mesh": "SM_TP_MailPacket",
+      "row": 1,
+      "column_from_player": 1,
+      "margins_cm": {
+        "left": 3.384,
+        "right": 0.115,
+        "back": 6.968,
+        "front": 4.112,
+        "overhead": 12.8,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 02",
+      "mesh": "SM_TP_DispatchFolio",
+      "row": 1,
+      "column_from_player": 2,
+      "margins_cm": {
+        "left": 2.226,
+        "right": 4.862,
+        "back": 5.281,
+        "front": 5.405,
+        "overhead": 13.75,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 03",
+      "mesh": "SM_TP_MailPacket",
+      "row": 1,
+      "column_from_player": 3,
+      "margins_cm": {
+        "left": 1.763,
+        "right": 2.49,
+        "back": 5.468,
+        "front": 5.699,
+        "overhead": 12.4,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 04",
+      "mesh": "SM_TP_DispatchFolio",
+      "row": 2,
+      "column_from_player": 1,
+      "margins_cm": {
+        "left": 2.493,
+        "right": 4.922,
+        "back": 6.229,
+        "front": 5.901,
+        "overhead": 14.4,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 05",
+      "mesh": "SM_TP_MailPacket",
+      "row": 2,
+      "column_from_player": 2,
+      "margins_cm": {
+        "left": 2.239,
+        "right": 1.337,
+        "back": 6.669,
+        "front": 3.825,
+        "overhead": 12.6,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 06",
+      "mesh": "SM_TP_DispatchFolio",
+      "row": 3,
+      "column_from_player": 2,
+      "margins_cm": {
+        "left": 2.707,
+        "right": 3.534,
+        "back": 5.951,
+        "front": 4.242,
+        "overhead": 14.1,
+        "on_shelf": -0.0
+      }
+    },
+    {
+      "label": "NQ Filed packet 07",
+      "mesh": "SM_TP_MailPacket",
+      "row": 3,
+      "column_from_player": 3,
+      "margins_cm": {
+        "left": 1.694,
+        "right": 1.96,
+        "back": 5.365,
+        "front": 6.101,
+        "overhead": 13.55,
+        "on_shelf": -0.0
+      }
+    }
+  ],
+  "table_gap_cm_using_vertices": 7.016,
+  "nonphysical_water_effects": 7
+}
