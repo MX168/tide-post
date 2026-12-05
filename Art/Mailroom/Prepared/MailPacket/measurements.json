@@ -1,0 +1,11 @@
+{
+  "source": "MailPacket.glb",
+  "mesh": "SM_TP_MailPacket",
+  "triangles": 25366,
+  "Blender_dimensions_cm": [
+    13.01,
+    20.4,
+    8.43
+  ],
+  "pivot": "base"
+}

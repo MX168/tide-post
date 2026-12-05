@@ -1,0 +1,428 @@
+{
+  "ProofCrab": {
+    "bones": 19,
+    "seconds": 2.0,
+    "vertices": 7633,
+    "moving_bones": 18,
+    "dimensions_cm": [
+      32.48,
+      33.0,
+      26.8
+    ]
+  },
+  "EchoBell": {
+    "bones": 25,
+    "seconds": 3.3333333333333335,
+    "vertices": 5053,
+    "moving_bones": 24,
+    "dimensions_cm": [
+      26.07,
+      25.44,
+      40.0
+    ]
+  },
+  "ClockSnail": {
+    "bones": 6,
+    "seconds": 4.0,
+    "vertices": 2131,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      10.66,
+      14.0,
+      9.84
+    ]
+  },
+  "PaperRay": {
+    "bones": 7,
+    "seconds": 2.6666666666666665,
+    "vertices": 3992,
+    "moving_bones": 6,
+    "dimensions_cm": [
+      24.73,
+      35.0,
+      21.3
+    ]
+  },
+  "Shoal01": {
+    "bones": 6,
+    "seconds": 1.3333333333333333,
+    "vertices": 184,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      37.74,
+      5.27,
+      19.7
+    ]
+  },
+  "Shoal02": {
+    "bones": 6,
+    "seconds": 1.6666666666666667,
+    "vertices": 897,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      38.48,
+      5.55,
+      13.61
+    ]
+  },
+  "Starfish": {
+    "bones": 11,
+    "seconds": 6.0,
+    "vertices": 896,
+    "moving_bones": 10,
+    "dimensions_cm": [
+      40.36,
+      42.01,
+      8.04
+    ]
+  },
+  "Cuttlefish": {
+    "bones": 28,
+    "seconds": 2.6666666666666665,
+    "vertices": 2692,
+    "moving_bones": 27,
+    "dimensions_cm": [
+      17.25,
+      43.0,
+      17.92
+    ]
+  },
+  "SeaTurtle": {
+    "bones": 9,
+    "seconds": 4.666666666666667,
+    "vertices": 4973,
+    "moving_bones": 8,
+    "dimensions_cm": [
+      77.39,
+      78.0,
+      41.06
+    ]
+  },
+  "ScarletFan": {
+    "bones": 16,
+    "seconds": 4.666666666666667,
+    "vertices": 21368,
+    "actions": [
+      "AN_ScarletFan",
+      "AN_ScarletFan_Touch"
+    ],
+    "moving_bones": 15,
+    "dimensions_cm": [
+      109.18,
+      27.7,
+      110.0
+    ]
+  },
+  "CarnationCoral": {
+    "bones": 16,
+    "seconds": 4.0,
+    "vertices": 15689,
+    "actions": [
+      "AN_CarnationCoral",
+      "AN_CarnationCoral_Touch"
+    ],
+    "moving_bones": 15,
+    "dimensions_cm": [
+      63.19,
+      35.7,
+      67.0
+    ]
+  },
+  "TableCoral": {
+    "bones": 9,
+    "seconds": 6.0,
+    "vertices": 14713,
+    "actions": [
+      "AN_TableCoral"
+    ],
+    "moving_bones": 8,
+    "dimensions_cm": [
+      112.0,
+      73.17,
+      75.13
+    ]
+  },
+  "ReefLionfish": {
+    "bones": 12,
+    "seconds": 3.0833333333333335,
+    "vertices": 8742,
+    "actions": [
+      "AN_ReefLionfish"
+    ],
+    "moving_bones": 11,
+    "dimensions_cm": [
+      32.0,
+      9.96,
+      29.73
+    ]
+  },
+  "LyretailAnthias": {
+    "bones": 8,
+    "seconds": 1.5833333333333333,
+    "vertices": 3730,
+    "actions": [
+      "AN_LyretailAnthias"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      16.0,
+      7.14,
+      7.46
+    ]
+  },
+  "BlueNudibranch": {
+    "bones": 18,
+    "seconds": 4.666666666666667,
+    "vertices": 8777,
+    "actions": [
+      "AN_BlueNudibranch",
+      "AN_BlueNudibranch_Touch"
+    ],
+    "moving_bones": 17,
+    "dimensions_cm": [
+      8.8,
+      3.91,
+      3.46
+    ]
+  },
+  "SilverGlassfish": {
+    "bones": 8,
+    "seconds": 1.25,
+    "vertices": 2860,
+    "actions": [
+      "AN_SilverGlassfish"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      11.5,
+      3.37,
+      5.34
+    ]
+  },
+  "BlueGreenChromis": {
+    "bones": 8,
+    "seconds": 1.5,
+    "vertices": 3736,
+    "actions": [
+      "AN_BlueGreenChromis"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      14.0,
+      5.76,
+      6.89
+    ]
+  },
+  "LongfinBannerfish": {
+    "bones": 10,
+    "seconds": 2.3333333333333335,
+    "vertices": 5635,
+    "actions": [
+      "AN_LongfinBannerfish"
+    ],
+    "moving_bones": 9,
+    "dimensions_cm": [
+      24.0,
+      10.06,
+      17.98
+    ]
+  },
+  "YellowtailScad": {
+    "bones": 8,
+    "seconds": 1.3333333333333333,
+    "vertices": 3853,
+    "actions": [
+      "AN_YellowtailScad"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      36.0,
+      14.85,
+      14.36
+    ]
+  },
+  "SpottedReefGoby": {
+    "bones": 10,
+    "seconds": 3.0,
+    "vertices": 4687,
+    "actions": [
+      "AN_SpottedReefGoby"
+    ],
+    "moving_bones": 9,
+    "dimensions_cm": [
+      12.5,
+      6.16,
+      3.43
+    ]
+  },
+  "HumpbackWhale": {
+    "bones": 8,
+    "seconds": 6.0,
+    "vertices": 15374,
+    "actions": [
+      "AN_HumpbackWhale"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      1580.0,
+      702.46,
+      531.95
+    ]
+  },
+  "GiantSquid": {
+    "bones": 24,
+    "seconds": 3.8333333333333335,
+    "vertices": 13993,
+    "actions": [
+      "AN_GiantSquid"
+    ],
+    "moving_bones": 23,
+    "dimensions_cm": [
+      650.0,
+      118.98,
+      297.08
+    ]
+  },
+  "OceanGreenTurtle": {
+    "bones": 9,
+    "seconds": 4.5,
+    "vertices": 9846,
+    "actions": [
+      "AN_OceanGreenTurtle"
+    ],
+    "moving_bones": 8,
+    "dimensions_cm": [
+      155.0,
+      126.4,
+      56.6
+    ]
+  },
+  "MoonJelly": {
+    "bones": 23,
+    "seconds": 2.75,
+    "vertices": 3890,
+    "actions": [
+      "AN_MoonJelly"
+    ],
+    "moving_bones": 22,
+    "dimensions_cm": [
+      33.41,
+      29.27,
+      43.0
+    ]
+  },
+  "ReefRockCrab": {
+    "bones": 21,
+    "seconds": 2.1666666666666665,
+    "vertices": 5977,
+    "actions": [
+      "AN_ReefRockCrab"
+    ],
+    "moving_bones": 20,
+    "dimensions_cm": [
+      37.0,
+      33.36,
+      14.3
+    ]
+  },
+  "JuvenileReefCrab": {
+    "bones": 21,
+    "seconds": 1.75,
+    "vertices": 3511,
+    "actions": [
+      "AN_JuvenileReefCrab"
+    ],
+    "moving_bones": 20,
+    "dimensions_cm": [
+      7.46,
+      10.5,
+      3.59
+    ]
+  },
+  "GlassShrimp": {
+    "bones": 16,
+    "seconds": 1.4166666666666667,
+    "vertices": 2944,
+    "actions": [
+      "AN_GlassShrimp"
+    ],
+    "moving_bones": 15,
+    "dimensions_cm": [
+      10.7,
+      3.67,
+      3.03
+    ]
+  },
+  "BigeyeTrevally": {
+    "bones": 6,
+    "seconds": 1.5833333333333333,
+    "vertices": 3621,
+    "actions": [
+      "AN_BigeyeTrevally"
+    ],
+    "moving_bones": 5,
+    "dimensions_cm": [
+      40.0,
+      18.48,
+      20.16
+    ]
+  },
+  "GiantReefOctopus": {
+    "bones": 26,
+    "seconds": 5.166666666666667,
+    "vertices": 17236,
+    "actions": [
+      "AN_GiantReefOctopus",
+      "AN_GiantReefOctopus_Touch"
+    ],
+    "moving_bones": 25,
+    "dimensions_cm": [
+      465.0,
+      442.3,
+      103.54
+    ]
+  },
+  "BellLimpet": {
+    "bones": 9,
+    "seconds": 4.0,
+    "vertices": 5740,
+    "actions": [
+      "AN_BellLimpet",
+      "AN_BellLimpet_Touch"
+    ],
+    "moving_bones": 8,
+    "dimensions_cm": [
+      18.0,
+      12.28,
+      7.96
+    ]
+  },
+  "VeilSkate": {
+    "bones": 9,
+    "seconds": 2.6666666666666665,
+    "vertices": 9033,
+    "actions": [
+      "AN_VeilSkate"
+    ],
+    "moving_bones": 8,
+    "dimensions_cm": [
+      247.62,
+      280.0,
+      49.25
+    ]
+  },
+  "BottlenoseDolphin": {
+    "bones": 8,
+    "seconds": 1.3333333333333333,
+    "vertices": 8582,
+    "actions": [
+      "AN_BottlenoseDolphin"
+    ],
+    "moving_bones": 7,
+    "dimensions_cm": [
+      270.0,
+      107.42,
+      95.66
+    ]
+  }
+}
