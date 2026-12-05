@@ -1,0 +1,1 @@
+sheet=T_Cine0_07 visible=1 camera=X=0.000 Y=0.000 Z=120.000 forward=X=1.000 Y=0.000 Z=0.000 screen=X=143.000 Y=0.000 Z=120.000 view_dot=1.000

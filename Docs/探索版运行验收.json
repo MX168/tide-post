@@ -1,0 +1,130 @@
+{
+  "edition": "UE 5.9 Win64 Shipping",
+  "five_nights": [
+    {
+      "ending": "A",
+      "exit": 0,
+      "letters": 5
+    },
+    {
+      "ending": "B",
+      "exit": 0,
+      "letters": 5
+    }
+  ],
+  "in_game_reef": {
+    "passed": true,
+    "swim_cm": 139.19,
+    "exhausted": 0.0,
+    "rest_one_second": 4.0,
+    "plankton_one_second": 12.0,
+    "school_size": 12,
+    "animated_original_placements": 20,
+    "cuttlefish_and_turtle": true,
+    "safe_grip_and_wrist": true,
+    "bright_response": 0.963,
+    "dim_response": 0.288
+  },
+  "openxr": {
+    "runtime": "OpenXR",
+    "stereo": true,
+    "pose_valid": true,
+    "two_eye_poses": true,
+    "eye_separation_cm": 6.3,
+    "tracked_stereo_frames": 2159,
+    "elapsed_s": 16.0,
+    "passed": true,
+    "in_game_light_changed": true,
+    "in_game_seat_changed": true,
+    "in_game_swim": true,
+    "in_game_reef_arch_crossed": true,
+    "wreck_manifest_via_xr_action": true,
+    "snap_degrees": 30.0,
+    "turn_eye_shift_cm": 0.131,
+    "world_units_per_metre": 100.0,
+    "investigation_focus": 0,
+    "ray_origin_cm": "X=109.000 Y=-161.707 Z=119.394",
+    "ray_direction": "X=0.000 Y=0.848 Z=-0.530"
+  },
+  "compositor_submits": 2112,
+  "physical_pico_verified": false,
+  "android_apk_verified": false,
+  "reef_arch": {
+    "passed": true,
+    "arch_inside_width_cm_at_z43": 288.0,
+    "seabed_to_soffit_cm": 300.6,
+    "sampled_bed_relief_cm": 182.0,
+    "swim_start_y_cm": 475,
+    "swim_end_y_cm": 1710.0,
+    "wall_stopped_swimmer": true,
+    "floor_stopped_swimmer": true,
+    "crabs": 6,
+    "juvenile_fish": 15,
+    "all_skeletons_playing": true,
+    "crab_travel_cm": 65.1,
+    "fry_travel_cm": 109.2,
+    "frames": 192
+  },
+  "water_drift": {
+    "bubbles": 100,
+    "flakes": 204,
+    "frames": 48,
+    "game_seconds": 4.9,
+    "rising_intervals": 4762,
+    "sampled_intervals": 4800,
+    "mean_flake_travel_cm": 42.7,
+    "passed": true
+  },
+  "shipwreck_investigation": {
+    "passed": true,
+    "mailroom": 1,
+    "chartroom": 1,
+    "hold": 1,
+    "audio_inspect_hint_close": [
+      1,
+      1,
+      1
+    ],
+    "pinch_with_release_latch": 1,
+    "unread_clues_locked": 1,
+    "incorrect_sequence_reset": 1,
+    "saved_partial_sequence": 1,
+    "letter_archived_on_disk": 1,
+    "solid_floor": 1,
+    "brass_fall_cm": 19.25,
+    "cork_rise_cm": 18.75,
+    "gravity_cm_s2": -980.0,
+    "linked_animals": 2,
+    "world_units_per_metre": 100.0,
+    "pointer_hint_and_close": 1,
+    "open_palm_hint": 1,
+    "animal_replies": 1,
+    "lid_open_degrees": 83.0,
+    "brass_mass_kg": 1.3,
+    "float_mass_kg": 0.21,
+    "swim_test_hz": [
+      30,
+      60,
+      90
+    ],
+    "swim_total_cm": 104.813,
+    "max_travel_difference_cm": 0.0005,
+    "stopped_speed_cm_s": 0.0,
+    "swimmer_clearance_above_solid_deck_cm": 19.31,
+    "floor_query_hit": 1,
+    "deck_height_cm": 15.0,
+    "stopped_eye_height_cm": 34.31,
+    "hidden_relics_saved": 1,
+    "fish_bubble_bursts": 4,
+    "music_playing": 1,
+    "surveyed_route_points": 22,
+    "returned_via_guidance_and_signed": 1
+  },
+  "shipwreck_layout": {
+    "source_ship_scene_objects": 202,
+    "objects_before_case": 349,
+    "previous_objects_with_same_mesh_transform": 349,
+    "new_level_actors": 33,
+    "objects_after_case": 382
+  }
+}
