@@ -1,0 +1,137 @@
+{
+  "ScarletFan": {
+    "bones": 16,
+    "actions": [
+      "AN_ScarletFan",
+      "AN_ScarletFan_Touch"
+    ],
+    "period_s": 4.666666666666667,
+    "max_cycle_deformation_cm": 6.9219,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": true,
+    "max_weight_error": 4e-08,
+    "triangle_count": 18000
+  },
+  "CarnationCoral": {
+    "bones": 16,
+    "actions": [
+      "AN_CarnationCoral",
+      "AN_CarnationCoral_Touch"
+    ],
+    "period_s": 4.0,
+    "max_cycle_deformation_cm": 4.8813,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": true,
+    "max_weight_error": 4e-08,
+    "triangle_count": 15500
+  },
+  "TableCoral": {
+    "bones": 9,
+    "actions": [
+      "AN_TableCoral"
+    ],
+    "period_s": 6.0,
+    "max_cycle_deformation_cm": 0.4615,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": true,
+    "max_weight_error": 3e-08,
+    "triangle_count": 11500
+  },
+  "ReefLionfish": {
+    "bones": 12,
+    "actions": [
+      "AN_ReefLionfish"
+    ],
+    "period_s": 3.0833333333333335,
+    "max_cycle_deformation_cm": 4.3916,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 9600
+  },
+  "LyretailAnthias": {
+    "bones": 8,
+    "actions": [
+      "AN_LyretailAnthias"
+    ],
+    "period_s": 1.5833333333333333,
+    "max_cycle_deformation_cm": 3.3938,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 4200
+  },
+  "BlueNudibranch": {
+    "bones": 18,
+    "actions": [
+      "AN_BlueNudibranch",
+      "AN_BlueNudibranch_Touch"
+    ],
+    "period_s": 4.666666666666667,
+    "max_cycle_deformation_cm": 0.2414,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 13498
+  },
+  "SilverGlassfish": {
+    "bones": 8,
+    "actions": [
+      "AN_SilverGlassfish"
+    ],
+    "period_s": 1.25,
+    "max_cycle_deformation_cm": 2.4987,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 3100
+  },
+  "BlueGreenChromis": {
+    "bones": 8,
+    "actions": [
+      "AN_BlueGreenChromis"
+    ],
+    "period_s": 1.5,
+    "max_cycle_deformation_cm": 3.1416,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 4500
+  },
+  "LongfinBannerfish": {
+    "bones": 10,
+    "actions": [
+      "AN_LongfinBannerfish"
+    ],
+    "period_s": 2.3333333333333335,
+    "max_cycle_deformation_cm": 1.6741,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 7000
+  },
+  "YellowtailScad": {
+    "bones": 8,
+    "actions": [
+      "AN_YellowtailScad"
+    ],
+    "period_s": 1.3333333333333333,
+    "max_cycle_deformation_cm": 8.1106,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 5e-08,
+    "triangle_count": 4199
+  },
+  "SpottedReefGoby": {
+    "bones": 10,
+    "actions": [
+      "AN_SpottedReefGoby"
+    ],
+    "period_s": 3.0,
+    "max_cycle_deformation_cm": 3.0024,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 5e-08,
+    "triangle_count": 6099
+  }
+}
