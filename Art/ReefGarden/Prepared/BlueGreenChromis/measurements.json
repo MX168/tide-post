@@ -1,0 +1,11 @@
+{
+  "source": "BlueGreenChromis.glb",
+  "mesh": "SM_TP_BlueGreenChromis",
+  "triangles": 4500,
+  "Blender_dimensions_cm": [
+    14.0,
+    5.76,
+    6.89
+  ],
+  "pivot": "centre"
+}
