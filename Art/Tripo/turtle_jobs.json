@@ -1,0 +1,10 @@
+{
+  "SeaTurtle": {
+    "task_id": "037e1704-f252-4765-9c34-3679189a6289",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "One photorealistic juvenile green sea turtle Chelonia mydas in horizontal swimming rest pose, dorsal shell seen clearly, broad low oval carapace patterned with realistic olive brown scutes, a small rounded head extended in front, four clearly separated natural marine flippers, long paddle shaped foreflippers extended laterally and short rear flippers. Realistic nonmetallic skin, olive mottled back, pale sand belly. Marine wildlife scan for underwater game, whole animal only, no rocks, no coral, no base, no lettering.",
+    "status": "success",
+    "credits": null
+  }
+}

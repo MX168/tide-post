@@ -1,0 +1,42 @@
+{
+  "ProofCrab": {
+    "task_id": "7e1f9460-8ffe-4918-8369-bcf8f2193b27",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "Photorealistic abyssal hermit crab adapted to an underwater post office, apple-sized olive rust shell clad in a worn black typewriter ribbon cassette, one antique brass pen-nib pincer and one faded burgundy rubber eraser pincer, anatomically credible segmented legs with barnacles and oxidised bronze rivets. One animal, isolated, no platform, neutral stance, realistic PBR, natural rough shells, no text.",
+    "status": "success",
+    "credits": null
+  },
+  "Stamp": {
+    "task_id": "ba23303b-e871-4938-bea0-628d4b6f9291",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "A single antique maritime post office hand stamp, upright with a wide circular tarnished brass stamping foot, dark burgundy turned wooden handle, fine wear around grip, salt oxidation and rust on a brass collar, aged red rubber seal on flat bottom. Handheld 18 cm tall functional object, isolated on no base, photorealistic PBR, no writing, no scenery.",
+    "status": "success",
+    "credits": null
+  },
+  "EchoBell": {
+    "task_id": "ba6f4f0b-afb6-448d-ac73-fdd405795134",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "One photorealistic deep sea bell jellyfish, naturally semi-opaque pale turquoise gelatinous bell with bioluminescent amber organ and four long trailing off-white perforated paper ribbon tentacles, restrained subaquatic realism, pale cyan subsurface appearance, believable irregular surface and fine radial grooves. Single animal in relaxed pose, isolated, no base.",
+    "status": "success",
+    "credits": null
+  },
+  "ClockSnail": {
+    "task_id": "2ae66ac1-915b-4dab-a27b-202d931eac60",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "Photorealistic small sea snail with fleshy olive foot, two flexible antennae, shell replaced by an antique worn brass nautical pressure gauge, circular oxidised metal case, cloudy glass, faded ivory dial and one dark needle, natural fine sediment and seawater wear, physically plausible shape, single creature, no base. Realistic PBR.",
+    "status": "success",
+    "credits": null
+  },
+  "PaperRay": {
+    "task_id": "21d9b589-f3fb-4259-89d0-af03bfcd28f6",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "One small realistic underwater manta ray shaped from waterlogged discarded ivory paper sheets and thin brass hinges. Credible manta silhouette, two broad folded wings, thin curved tail, crease relief, saturated paper fibres, worn ink traces and two tiny dark mechanical eyes. Neutral swimming glide pose. Naturalistic material study, no stand, no background.",
+    "status": "success",
+    "credits": null
+  }
+}

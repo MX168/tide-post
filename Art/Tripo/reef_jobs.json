@@ -1,0 +1,10 @@
+{
+  "Cuttlefish": {
+    "task_id": "114c8d00-43b0-46b5-b91e-e1f42edd4c54",
+    "version": "v3",
+    "base": "https://openapi.tripo3d.ai/v3",
+    "prompt": "One isolated photorealistic common cuttlefish Sepia officinalis in neutral horizontal swimming pose, tapered oval mantle on one end, two large lateral eyes and short separated curled arms at the other end, continuous thin undulating fin skirt, subtle dark umber zebra bands on cream striated mantle and silver olive chromatophore skin. Anatomically natural realistic PBR, intact fins, no terrain no stand no text, one whole animal.",
+    "status": "success",
+    "credits": null
+  }
+}
