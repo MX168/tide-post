@@ -1,0 +1,27 @@
+{
+  "BellLimpet": {
+    "bones": 9,
+    "actions": [
+      "AN_BellLimpet",
+      "AN_BellLimpet_Touch"
+    ],
+    "period_s": 4.0,
+    "max_cycle_deformation_cm": 0.5432,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": true,
+    "max_weight_error": 4e-08,
+    "triangle_count": 6799
+  },
+  "VeilSkate": {
+    "bones": 9,
+    "actions": [
+      "AN_VeilSkate"
+    ],
+    "period_s": 2.6666666666666665,
+    "max_cycle_deformation_cm": 67.8695,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 14500
+  }
+}

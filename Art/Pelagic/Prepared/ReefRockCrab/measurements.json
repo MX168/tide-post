@@ -1,0 +1,11 @@
+{
+  "source": "ReefRockCrab.glb",
+  "mesh": "SM_TP_ReefRockCrab",
+  "triangles": 6799,
+  "Blender_dimensions_cm": [
+    37.0,
+    33.36,
+    14.3
+  ],
+  "pivot": "base"
+}

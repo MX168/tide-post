@@ -1,0 +1,83 @@
+{
+  "HumpbackWhale": {
+    "task_id": "1b169474-bfee-4c8d-bb77-61612a671d20",
+    "source": "HumpbackWhale.png",
+    "artifact": "HumpbackWhale.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "MoonJelly": {
+    "task_id": "2cd61396-398b-4963-b44d-e7b503c69c7e",
+    "source": "MoonJelly.png",
+    "artifact": "MoonJelly.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "JuvenileReefCrab": {
+    "task_id": "27e050f2-61c5-4b13-b544-3aa019fcbf0e",
+    "source": "JuvenileReefCrab.png",
+    "artifact": "JuvenileReefCrab.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "GlassShrimp": {
+    "task_id": "49362960-2002-48ce-ad36-df1332b40369",
+    "source": "GlassShrimp.png",
+    "artifact": "GlassShrimp.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "BigeyeTrevally": {
+    "task_id": "4d5ddcd1-035e-47ba-b19c-3311248e7778",
+    "source": "BigeyeTrevally.png",
+    "artifact": "BigeyeTrevally.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "GiantReefOctopus": {
+    "task_id": "816c2eaa-59f3-41d1-8db3-e1e34466491e",
+    "source": "GiantReefOctopus.png",
+    "artifact": "GiantReefOctopus.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "GiantSquid": {
+    "task_id": "45e2048b-43a6-4cfb-82c4-f5e42dfa6cdc",
+    "source": "GiantSquid.png",
+    "artifact": "GiantSquid.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "OceanGreenTurtle": {
+    "task_id": "54593e19-1c0b-451b-86db-cdb27581792c",
+    "source": "OceanGreenTurtle.png",
+    "artifact": "OceanGreenTurtle.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "ReefRockCrab": {
+    "task_id": "1f446bce-094a-49f2-87c9-c6cc7a176f35",
+    "source": "ReefRockCrab.png",
+    "artifact": "ReefRockCrab.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 40000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}
