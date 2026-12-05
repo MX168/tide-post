@@ -1,0 +1,11 @@
+{
+  "source": "BlueNudibranch.glb",
+  "mesh": "SM_TP_BlueNudibranch",
+  "triangles": 13498,
+  "Blender_dimensions_cm": [
+    8.8,
+    3.91,
+    3.46
+  ],
+  "pivot": "base"
+}

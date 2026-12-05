@@ -1,0 +1,11 @@
+{
+  "source": "CarnationCoral.glb",
+  "mesh": "SM_TP_CarnationCoral",
+  "triangles": 15500,
+  "Blender_dimensions_cm": [
+    63.19,
+    35.7,
+    67.0
+  ],
+  "pivot": "base"
+}

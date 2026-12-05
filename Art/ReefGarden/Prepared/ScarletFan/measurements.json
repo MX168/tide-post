@@ -1,0 +1,11 @@
+{
+  "source": "ScarletFan.glb",
+  "mesh": "SM_TP_ScarletFan",
+  "triangles": 18000,
+  "Blender_dimensions_cm": [
+    109.18,
+    27.7,
+    110.0
+  ],
+  "pivot": "base"
+}

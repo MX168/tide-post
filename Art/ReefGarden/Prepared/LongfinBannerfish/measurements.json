@@ -1,0 +1,11 @@
+{
+  "source": "LongfinBannerfish.glb",
+  "mesh": "SM_TP_LongfinBannerfish",
+  "triangles": 7000,
+  "Blender_dimensions_cm": [
+    24.0,
+    10.06,
+    17.98
+  ],
+  "pivot": "centre"
+}

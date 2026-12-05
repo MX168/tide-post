@@ -1,0 +1,11 @@
+{
+  "source": "ReefLionfish.glb",
+  "mesh": "SM_TP_ReefLionfish",
+  "triangles": 9600,
+  "Blender_dimensions_cm": [
+    32.0,
+    9.96,
+    29.73
+  ],
+  "pivot": "centre"
+}

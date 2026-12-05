@@ -1,0 +1,11 @@
+{
+  "source": "LyretailAnthias.glb",
+  "mesh": "SM_TP_LyretailAnthias",
+  "triangles": 4200,
+  "Blender_dimensions_cm": [
+    16.0,
+    7.14,
+    7.46
+  ],
+  "pivot": "centre"
+}
