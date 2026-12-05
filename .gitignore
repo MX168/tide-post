@@ -1,0 +1,16 @@
+# Unreal Engine generated / cache directories
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.user
+*.uproject.user
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
