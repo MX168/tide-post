@@ -1,0 +1,11 @@
+{
+  "source": "GlassShrimp.glb",
+  "mesh": "SM_TP_GlassShrimp",
+  "triangles": 2400,
+  "Blender_dimensions_cm": [
+    10.7,
+    3.67,
+    3.03
+  ],
+  "pivot": "centre"
+}

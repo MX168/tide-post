@@ -1,0 +1,11 @@
+{
+  "source": "HumpbackWhale.glb",
+  "mesh": "SM_TP_HumpbackWhale",
+  "triangles": 26000,
+  "Blender_dimensions_cm": [
+    1580.0,
+    702.46,
+    531.95
+  ],
+  "pivot": "centre"
+}

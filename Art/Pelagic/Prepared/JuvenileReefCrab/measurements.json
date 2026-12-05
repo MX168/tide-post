@@ -1,0 +1,11 @@
+{
+  "source": "JuvenileReefCrab.glb",
+  "mesh": "SM_TP_JuvenileReefCrab",
+  "triangles": 3600,
+  "Blender_dimensions_cm": [
+    7.46,
+    10.5,
+    3.59
+  ],
+  "pivot": "base"
+}

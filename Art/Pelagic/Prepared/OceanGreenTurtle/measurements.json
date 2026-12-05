@@ -1,0 +1,11 @@
+{
+  "source": "OceanGreenTurtle.glb",
+  "mesh": "SM_TP_OceanGreenTurtle",
+  "triangles": 15000,
+  "Blender_dimensions_cm": [
+    155.0,
+    126.4,
+    56.6
+  ],
+  "pivot": "centre"
+}
