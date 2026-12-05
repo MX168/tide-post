@@ -1,0 +1,11 @@
+{
+  "source": "TableCoral.glb",
+  "mesh": "SM_TP_TableCoral",
+  "triangles": 11500,
+  "Blender_dimensions_cm": [
+    112.0,
+    73.17,
+    75.13
+  ],
+  "pivot": "base"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "YellowtailScad.glb",
+  "mesh": "SM_TP_YellowtailScad",
+  "triangles": 4199,
+  "Blender_dimensions_cm": [
+    36.0,
+    14.85,
+    14.36
+  ],
+  "pivot": "centre"
+}

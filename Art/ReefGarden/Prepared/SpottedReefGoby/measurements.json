@@ -1,0 +1,11 @@
+{
+  "source": "SpottedReefGoby.glb",
+  "mesh": "SM_TP_SpottedReefGoby",
+  "triangles": 6099,
+  "Blender_dimensions_cm": [
+    12.5,
+    6.16,
+    3.43
+  ],
+  "pivot": "base"
+}
