@@ -1,0 +1,11 @@
+{
+  "source": "PocketCompass.glb",
+  "mesh": "SM_TP_PocketCompass",
+  "triangles": 48694,
+  "Blender_dimensions_cm": [
+    13.31,
+    13.2,
+    18.0
+  ],
+  "pivot": "base"
+}

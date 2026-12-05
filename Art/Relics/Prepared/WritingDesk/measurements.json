@@ -1,0 +1,11 @@
+{
+  "source": "WritingDesk.glb",
+  "mesh": "SM_TP_WritingDesk",
+  "triangles": 45376,
+  "Blender_dimensions_cm": [
+    53.53,
+    102.0,
+    56.0
+  ],
+  "pivot": "base"
+}
