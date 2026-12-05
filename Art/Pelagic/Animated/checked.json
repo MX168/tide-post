@@ -1,0 +1,111 @@
+{
+  "HumpbackWhale": {
+    "bones": 8,
+    "actions": [
+      "AN_HumpbackWhale"
+    ],
+    "period_s": 6.0,
+    "max_cycle_deformation_cm": 191.9824,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 5e-08,
+    "triangle_count": 26000
+  },
+  "GiantSquid": {
+    "bones": 24,
+    "actions": [
+      "AN_GiantSquid"
+    ],
+    "period_s": 3.8333333333333335,
+    "max_cycle_deformation_cm": 43.3091,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 21498
+  },
+  "OceanGreenTurtle": {
+    "bones": 9,
+    "actions": [
+      "AN_OceanGreenTurtle"
+    ],
+    "period_s": 4.5,
+    "max_cycle_deformation_cm": 30.9455,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 15000
+  },
+  "MoonJelly": {
+    "bones": 23,
+    "actions": [
+      "AN_MoonJelly"
+    ],
+    "period_s": 2.75,
+    "max_cycle_deformation_cm": 5.7436,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 3800
+  },
+  "ReefRockCrab": {
+    "bones": 21,
+    "actions": [
+      "AN_ReefRockCrab"
+    ],
+    "period_s": 2.1666666666666665,
+    "max_cycle_deformation_cm": 2.0717,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 6799
+  },
+  "JuvenileReefCrab": {
+    "bones": 21,
+    "actions": [
+      "AN_JuvenileReefCrab"
+    ],
+    "period_s": 1.75,
+    "max_cycle_deformation_cm": 0.3975,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 3600
+  },
+  "GlassShrimp": {
+    "bones": 16,
+    "actions": [
+      "AN_GlassShrimp"
+    ],
+    "period_s": 1.4166666666666667,
+    "max_cycle_deformation_cm": 1.5453,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 2400
+  },
+  "BigeyeTrevally": {
+    "bones": 6,
+    "actions": [
+      "AN_BigeyeTrevally"
+    ],
+    "period_s": 1.5833333333333333,
+    "max_cycle_deformation_cm": 7.5994,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 4e-08,
+    "triangle_count": 3900
+  },
+  "GiantReefOctopus": {
+    "bones": 26,
+    "actions": [
+      "AN_GiantReefOctopus",
+      "AN_GiantReefOctopus_Touch"
+    ],
+    "period_s": 5.166666666666667,
+    "max_cycle_deformation_cm": 84.252,
+    "max_loop_seam_cm": 0.0,
+    "fixed_colony_base": false,
+    "max_weight_error": 5e-08,
+    "triangle_count": 29500
+  }
+}
