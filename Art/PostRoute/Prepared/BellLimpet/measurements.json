@@ -1,0 +1,11 @@
+{
+  "source": "BellLimpet.glb",
+  "mesh": "SM_TP_BellLimpet",
+  "triangles": 6799,
+  "Blender_dimensions_cm": [
+    18.0,
+    12.28,
+    7.96
+  ],
+  "pivot": "base"
+}

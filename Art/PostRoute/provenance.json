@@ -1,0 +1,20 @@
+{
+  "BellLimpet": {
+    "task_id": "d06df414-c0a9-4224-bbde-41ae0d73e0eb",
+    "source": "BellLimpet.png",
+    "artifact": "BellLimpet.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 27000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "VeilSkate": {
+    "task_id": "a6dc7e78-cd65-4e41-8a57-2011cd3a9b59",
+    "source": "VeilSkate.png",
+    "artifact": "VeilSkate.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 27000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}

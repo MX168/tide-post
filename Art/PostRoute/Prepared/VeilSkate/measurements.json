@@ -1,0 +1,11 @@
+{
+  "source": "VeilSkate.glb",
+  "mesh": "SM_TP_VeilSkate",
+  "triangles": 14500,
+  "Blender_dimensions_cm": [
+    247.62,
+    280.0,
+    49.25
+  ],
+  "pivot": "centre"
+}
