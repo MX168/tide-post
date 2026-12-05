@@ -1,0 +1,10 @@
+[
+  {
+    "Name": "Saltwater",
+    "ClearWaterLoss": 1,
+    "StormLoss": 2,
+    "LeadingPageFactor": 1.5,
+    "ShortGripLoss": 5,
+    "HeldGripLoss": 30
+  }
+]

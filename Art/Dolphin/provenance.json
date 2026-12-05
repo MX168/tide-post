@@ -1,0 +1,11 @@
+{
+  "BottlenoseDolphin": {
+    "task_id": "384df313-99be-42a5-bb38-ff9b1e253a38",
+    "source": "BottlenoseDolphin.png",
+    "artifact": "BottlenoseDolphin.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 18000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}

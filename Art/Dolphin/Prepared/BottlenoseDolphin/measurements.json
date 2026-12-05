@@ -1,0 +1,11 @@
+{
+  "source": "BottlenoseDolphin.glb",
+  "mesh": "SM_TP_BottlenoseDolphin",
+  "triangles": 13799,
+  "Blender_dimensions_cm": [
+    270.0,
+    107.42,
+    95.66
+  ],
+  "pivot": "centre"
+}
