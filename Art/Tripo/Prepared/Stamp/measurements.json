@@ -1,0 +1,11 @@
+{
+  "source": "Stamp.glb",
+  "mesh": "SM_TP_Stamp",
+  "triangles": 2643,
+  "Blender_dimensions_cm": [
+    11.86,
+    11.86,
+    19.0
+  ],
+  "pivot": "base"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "Cuttlefish.glb",
+  "mesh": "SM_TP_Cuttlefish",
+  "triangles": 3871,
+  "Blender_dimensions_cm": [
+    17.25,
+    43.0,
+    17.92
+  ],
+  "pivot": "centre"
+}

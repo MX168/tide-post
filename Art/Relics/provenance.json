@@ -1,0 +1,38 @@
+{
+  "WatchLedger": {
+    "task_id": "91936679-b42b-47e0-99d8-153e74332dcf",
+    "source": "WatchLedger.png",
+    "artifact": "WatchLedger.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 50000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "PocketCompass": {
+    "task_id": "e85002ae-203c-4a80-86fd-d0f46bbe0ad4",
+    "source": "PocketCompass.png",
+    "artifact": "PocketCompass.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 50000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "DispatchBag": {
+    "task_id": "010273da-d237-4776-959c-48fa3a2be5c8",
+    "source": "DispatchBag.png",
+    "artifact": "DispatchBag.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 50000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "WritingDesk": {
+    "task_id": "9d823c0b-e66a-4fd4-8153-b171f527674f",
+    "source": "WritingDesk.png",
+    "artifact": "WritingDesk.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 50000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}

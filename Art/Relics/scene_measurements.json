@@ -1,0 +1,38 @@
+{
+  "WatchLedger": {
+    "lod_count": 3,
+    "lod_triangles": [
+      47858,
+      19144,
+      5742
+    ],
+    "placed_height_cm": 7.8
+  },
+  "DispatchBag": {
+    "lod_count": 3,
+    "lod_triangles": [
+      48136,
+      19254,
+      5776
+    ],
+    "placed_height_cm": 13.7
+  },
+  "PocketCompass": {
+    "lod_count": 3,
+    "lod_triangles": [
+      48694,
+      19478,
+      5844
+    ],
+    "placed_height_cm": 18.0,
+    "face_yaw": 79.07
+  },
+  "WritingDesk": {
+    "lod_count": 3,
+    "lod_triangles": [
+      45376,
+      18150,
+      5446
+    ]
+  }
+}

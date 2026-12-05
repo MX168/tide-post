@@ -1,0 +1,11 @@
+{
+  "source": "PaperRay.glb",
+  "mesh": "SM_TP_PaperRay",
+  "triangles": 2626,
+  "Blender_dimensions_cm": [
+    24.73,
+    35.0,
+    21.3
+  ],
+  "pivot": "centre"
+}

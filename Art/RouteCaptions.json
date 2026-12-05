@@ -1,0 +1,21 @@
+{
+  "WakeStart": "跟着青蓝光点游。游到光点尽头，看看是谁留下了转运单。",
+  "MarkInspect": "调查",
+  "MarkGrip": "拿起",
+  "GripPC": "按住右键拿起",
+  "GripXR": "握住右握把拿起",
+  "GripHand": "捏住拿起",
+  "InspectPC": "E / 左键调查",
+  "InspectXR": "右扳机调查",
+  "InspectHand": "捏合调查",
+  "TurnPC": "移动鼠标翻看 · 松开右键归位",
+  "TurnXR": "转动手腕翻看 · 松开归位",
+  "CompassBack": "指针还认得北。底盖刻的却是「家」。",
+  "BottleBack": "票签上画了三扇窗，只有第三扇是亮的。",
+  "LetterBack": "信封背面那三扇歪歪的小窗，是阿澄补上去的。",
+  "NearWake": "青蓝光点引航 · 金色双点可拿起",
+  "WakePractice": "跟着光点找到测试页。绿环长按承接，红环松手。",
+  "WakeOff": "收起引路光点。需要时按 Q，或摊开右掌。",
+  "WakeOn": "引路光点已开启。",
+  "SignedWake": "七号邮袋已签收。观潮时可跟随光点寻找未归档的纸页。"
+}

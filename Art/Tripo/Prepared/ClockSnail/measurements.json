@@ -1,0 +1,11 @@
+{
+  "source": "ClockSnail.glb",
+  "mesh": "SM_TP_ClockSnail",
+  "triangles": 3104,
+  "Blender_dimensions_cm": [
+    10.66,
+    14.0,
+    9.84
+  ],
+  "pivot": "base"
+}

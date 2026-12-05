@@ -1,0 +1,11 @@
+{
+  "source": "SeaTurtle.glb",
+  "mesh": "SM_TP_SeaTurtle",
+  "triangles": 4672,
+  "Blender_dimensions_cm": [
+    77.39,
+    78.0,
+    41.06
+  ],
+  "pivot": "centre"
+}

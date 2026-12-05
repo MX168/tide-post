@@ -1,0 +1,11 @@
+{
+  "source": "EchoBell.glb",
+  "mesh": "SM_TP_EchoBell",
+  "triangles": 3510,
+  "Blender_dimensions_cm": [
+    26.07,
+    25.44,
+    40.0
+  ],
+  "pivot": "centre"
+}

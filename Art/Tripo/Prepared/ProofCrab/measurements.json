@@ -1,0 +1,11 @@
+{
+  "source": "ProofCrab.glb",
+  "mesh": "SM_TP_ProofCrab",
+  "triangles": 4826,
+  "Blender_dimensions_cm": [
+    32.48,
+    33.0,
+    26.8
+  ],
+  "pivot": "base"
+}
