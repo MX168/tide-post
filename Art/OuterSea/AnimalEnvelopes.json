@@ -1,0 +1,404 @@
+{
+  "BellLimpet": {
+    "coverage": [
+      1.0113999843597412,
+      1.0371999740600586,
+      1.0
+    ],
+    "clips": [
+      {
+        "clip": "AN_BellLimpet",
+        "frames": 97
+      },
+      {
+        "clip": "AN_BellLimpet_Touch",
+        "frames": 33
+      }
+    ]
+  },
+  "BigeyeTrevally": {
+    "coverage": [
+      1.0,
+      1.0032000541687012,
+      1.0027999877929688
+    ],
+    "clips": [
+      {
+        "clip": "AN_BigeyeTrevally",
+        "frames": 39
+      }
+    ]
+  },
+  "BlueGreenChromis": {
+    "coverage": [
+      1.0,
+      1.061400055885315,
+      1.0084999799728394
+    ],
+    "clips": [
+      {
+        "clip": "AN_BlueGreenChromis",
+        "frames": 37
+      }
+    ]
+  },
+  "BlueNudibranch": {
+    "coverage": [
+      1.0048999786376953,
+      1.0182000398635864,
+      1.0083999633789062
+    ],
+    "clips": [
+      {
+        "clip": "AN_BlueNudibranch",
+        "frames": 113
+      },
+      {
+        "clip": "AN_BlueNudibranch_Touch",
+        "frames": 33
+      }
+    ]
+  },
+  "ClockSnail": {
+    "coverage": [
+      1.0514999628067017,
+      1.0404000282287598,
+      1.2438000440597534
+    ],
+    "clips": [
+      {
+        "clip": "AN_ClockSnail",
+        "frames": 97
+      }
+    ]
+  },
+  "Cuttlefish": {
+    "coverage": [
+      1.1792999505996704,
+      1.0461000204086304,
+      1.121899962425232
+    ],
+    "clips": [
+      {
+        "clip": "AN_Cuttlefish",
+        "frames": 65
+      }
+    ]
+  },
+  "EchoBell": {
+    "coverage": [
+      1.0204999446868896,
+      1.052299976348877,
+      1.05239999294281
+    ],
+    "clips": [
+      {
+        "clip": "AN_EchoBell",
+        "frames": 81
+      }
+    ]
+  },
+  "GiantReefOctopus": {
+    "coverage": [
+      1.1856000423431396,
+      1.0986000299453735,
+      1.0506999492645264
+    ],
+    "clips": [
+      {
+        "clip": "AN_GiantReefOctopus",
+        "frames": 125
+      },
+      {
+        "clip": "AN_GiantReefOctopus_Touch",
+        "frames": 33
+      }
+    ]
+  },
+  "GiantSquid": {
+    "coverage": [
+      1.051200032234192,
+      1.402500033378601,
+      1.1304999589920044
+    ],
+    "clips": [
+      {
+        "clip": "AN_GiantSquid",
+        "frames": 93
+      }
+    ]
+  },
+  "GlassShrimp": {
+    "coverage": [
+      1.0223000049591064,
+      1.0,
+      1.1936999559402466
+    ],
+    "clips": [
+      {
+        "clip": "AN_GlassShrimp",
+        "frames": 35
+      }
+    ]
+  },
+  "HumpbackWhale": {
+    "coverage": [
+      1.0442999601364136,
+      1.0895999670028687,
+      1.180400013923645
+    ],
+    "clips": [
+      {
+        "clip": "AN_HumpbackWhale",
+        "frames": 145
+      }
+    ]
+  },
+  "JuvenileReefCrab": {
+    "coverage": [
+      1.0505000352859497,
+      1.003499984741211,
+      1.0462000370025635
+    ],
+    "clips": [
+      {
+        "clip": "AN_JuvenileReefCrab",
+        "frames": 43
+      }
+    ]
+  },
+  "LongfinBannerfish": {
+    "coverage": [
+      1.0,
+      1.0388000011444092,
+      1.017799973487854
+    ],
+    "clips": [
+      {
+        "clip": "AN_LongfinBannerfish",
+        "frames": 57
+      }
+    ]
+  },
+  "LyretailAnthias": {
+    "coverage": [
+      1.0,
+      1.0400999784469604,
+      1.0242999792099
+    ],
+    "clips": [
+      {
+        "clip": "AN_LyretailAnthias",
+        "frames": 39
+      }
+    ]
+  },
+  "MoonJelly": {
+    "coverage": [
+      1.062399983406067,
+      1.0951999425888062,
+      1.0218000411987305
+    ],
+    "clips": [
+      {
+        "clip": "AN_MoonJelly",
+        "frames": 67
+      }
+    ]
+  },
+  "OceanGreenTurtle": {
+    "coverage": [
+      1.0061999559402466,
+      1.145799994468689,
+      1.5636999607086182
+    ],
+    "clips": [
+      {
+        "clip": "AN_OceanGreenTurtle",
+        "frames": 109
+      }
+    ]
+  },
+  "PaperRay": {
+    "coverage": [
+      1.0,
+      1.1926000118255615,
+      1.4384000301361084
+    ],
+    "clips": [
+      {
+        "clip": "AN_PaperRay",
+        "frames": 65
+      }
+    ]
+  },
+  "ProofCrab": {
+    "coverage": [
+      1.0118999481201172,
+      1.0306999683380127,
+      1.0255999565124512
+    ],
+    "clips": [
+      {
+        "clip": "AN_ProofCrab",
+        "frames": 49
+      }
+    ]
+  },
+  "ReefLionfish": {
+    "coverage": [
+      1.0,
+      1.291599988937378,
+      1.0132999420166016
+    ],
+    "clips": [
+      {
+        "clip": "AN_ReefLionfish",
+        "frames": 75
+      }
+    ]
+  },
+  "ReefRockCrab": {
+    "coverage": [
+      1.0089000463485718,
+      1.0089999437332153,
+      1.1238000392913818
+    ],
+    "clips": [
+      {
+        "clip": "AN_ReefRockCrab",
+        "frames": 53
+      }
+    ]
+  },
+  "SeaTurtle": {
+    "coverage": [
+      1.0958000421524048,
+      1.0200999975204468,
+      1.1886999607086182
+    ],
+    "clips": [
+      {
+        "clip": "AN_SeaTurtle",
+        "frames": 113
+      }
+    ]
+  },
+  "Shoal01": {
+    "coverage": [
+      1.0,
+      2.2091000080108643,
+      1.0006999969482422
+    ],
+    "clips": [
+      {
+        "clip": "AN_Shoal01",
+        "frames": 33
+      }
+    ]
+  },
+  "Shoal02": {
+    "coverage": [
+      1.0,
+      2.014899969100952,
+      1.000100016593933
+    ],
+    "clips": [
+      {
+        "clip": "AN_Shoal02",
+        "frames": 41
+      }
+    ]
+  },
+  "ShoreCrab": {
+    "coverage": [
+      1.0916999578475952,
+      1.1646000146865845,
+      1.1305999755859375
+    ],
+    "clips": [
+      {
+        "clip": "AN_ShoreCrab",
+        "frames": 33
+      }
+    ]
+  },
+  "SilverGlassfish": {
+    "coverage": [
+      1.0,
+      1.1438000202178955,
+      1.0161999464035034
+    ],
+    "clips": [
+      {
+        "clip": "AN_SilverGlassfish",
+        "frames": 31
+      }
+    ]
+  },
+  "SpottedReefGoby": {
+    "coverage": [
+      1.0264999866485596,
+      1.0082000494003296,
+      1.0185999870300293
+    ],
+    "clips": [
+      {
+        "clip": "AN_SpottedReefGoby",
+        "frames": 73
+      }
+    ]
+  },
+  "Starfish": {
+    "coverage": [
+      1.0109000205993652,
+      1.01010000705719,
+      1.2802000045776367
+    ],
+    "clips": [
+      {
+        "clip": "AN_Starfish",
+        "frames": 145
+      }
+    ]
+  },
+  "VeilSkate": {
+    "coverage": [
+      1.139299988746643,
+      1.003100037574768,
+      2.4147000312805176
+    ],
+    "clips": [
+      {
+        "clip": "AN_VeilSkate",
+        "frames": 65
+      }
+    ]
+  },
+  "YellowtailScad": {
+    "coverage": [
+      1.0,
+      1.0371999740600586,
+      1.0124000310897827
+    ],
+    "clips": [
+      {
+        "clip": "AN_YellowtailScad",
+        "frames": 33
+      }
+    ]
+  },
+  "MS03": {
+    "coverage": [
+      1.0128999948501587,
+      1.0585999488830566,
+      1.0154000520706177
+    ],
+    "clips": [
+      {
+        "clip": "FISH_RIG|Scene",
+        "frames": 97
+      }
+    ]
+  }
+}

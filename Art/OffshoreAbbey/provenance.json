@@ -1,0 +1,11 @@
+{
+  "SaltAbbey": {
+    "task_id": "09c93c7d-0f5f-46e2-8f5c-900c21e14d66",
+    "source": "SaltAbbey.png",
+    "artifact": "SaltAbbey.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 100000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}
