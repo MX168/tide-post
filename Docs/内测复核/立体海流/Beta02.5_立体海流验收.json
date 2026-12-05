@@ -1,0 +1,364 @@
+{
+  "version": "0.1.0-beta02.5",
+  "engine": "Unreal Engine 5.9",
+  "windows_binary_sha256": "483939e8d92b91a19c7c4c9832a930a5d35d45d020210993f8b3da93b9b7ba26",
+  "windows_cooked_files_sha256": {
+    "global.ucas": "1d390529c1cc7465853b99c7becb46e533f0a111cea1c3ffbae7dca032bcc862",
+    "global.utoc": "ce82a333da2391ebebc3e393fd50a92ac423f319d98c3826e091d0c0de77daa4",
+    "TidePost-Windows.pak": "29088b27d06c5543b61bf786ed211424e3f621927062c04e2ea924ee03bc512a",
+    "TidePost-Windows.ucas": "eb10252a9461a4d5172f91aa75d9d2d0c846ae9f99405e5814ddc058b0fffe4a",
+    "TidePost-Windows.utoc": "b11c10b17b5cbf767d27b51930e3396c75b9ba8601f6a7ccb6f20c9e269bd2bc"
+  },
+  "water_and_fish": {
+    "passed": true,
+    "surface_triangles": 37530,
+    "fixed_xy_wave_range_cm": 49.66,
+    "normal_swimmer_ascent_cm": 1172.5,
+    "head_clearance_cm": 44.8,
+    "upper_scad": 9,
+    "perching_gobies": 3,
+    "goby_sole_min_cm": 0.04,
+    "goby_dart_max_cm": 4.34,
+    "tail_packets": 883,
+    "entrained_microbubbles": 194,
+    "surface_ripples": 132,
+    "tracked_bubble_rise_cm": 97.81,
+    "bounded_instance_pools": 1,
+    "wake_sources_garden_school_nursery_wreck_courier": [
+      75,
+      12,
+      15,
+      19,
+      1
+    ],
+    "tail_packets_by_source": [
+      566,
+      120,
+      125,
+      29,
+      43
+    ]
+  },
+  "living_reef": {
+    "passed": true,
+    "fish_species_added": 7,
+    "fish_added": 75,
+    "lanes": 15,
+    "colonies": 35,
+    "nudibranchs": 3,
+    "skinned_and_playing": 1,
+    "foot_gap_cm_max": 0.059,
+    "foot_travel_cm": 9.62,
+    "fish_travel_cm": 62.72,
+    "gill_rest_cm": 0.598,
+    "gill_withdrawn_cm": 0.2,
+    "tail_yaw_range_deg": 77.67,
+    "click": 1,
+    "recovery": 1,
+    "coral_contact": 1,
+    "approach": 0.872,
+    "retreat": 0.982
+  },
+  "fixed_camera_comparison": {
+    "specular_layer_off_on": {
+      "fixed_pose": true,
+      "image_size": [
+        1600,
+        900
+      ],
+      "rgb_mean_0_255": 13.402,
+      "upper_centre_mean": 19.452,
+      "upper_centre_changed_gt_4_pct": 85.98,
+      "p95_rgb_change": 45.0,
+      "p99_positive_luminance": 66.02
+    },
+    "frozen_wave_phase_shift": {
+      "fixed_pose": true,
+      "image_size": [
+        1600,
+        900
+      ],
+      "rgb_mean_0_255": 19.235,
+      "upper_centre_mean": 20.277,
+      "upper_centre_changed_gt_4_pct": 88.97,
+      "p95_rgb_change": 48.0,
+      "p99_positive_luminance": 57.46
+    }
+  },
+  "downlight_comparison": {
+    "BlueWreck": {
+      "mean_rgb_change": 42.537,
+      "changed_percent": 99.4,
+      "lit_mean": 94.19
+    },
+    "ArchGarden": {
+      "mean_rgb_change": 16.548,
+      "changed_percent": 90.71,
+      "lit_mean": 95.25
+    },
+    "Surface": {
+      "mean_rgb_change": 49.586,
+      "changed_percent": 99.96,
+      "lit_mean": 133.68
+    },
+    "SandRipples": {
+      "mean_rgb_change": 20.754,
+      "changed_percent": 90.08,
+      "lit_mean": 128.08
+    },
+    "MailLight": {
+      "mean_rgb_change": 6.689,
+      "changed_percent": 37.65,
+      "lit_mean": 31.15
+    },
+    "time_change": 8.366
+  },
+  "headset": {
+    "runtime": "OpenXR",
+    "stereo": true,
+    "pose_valid": true,
+    "two_eye_poses": true,
+    "eye_separation_cm": 6.0,
+    "tracked_stereo_frames": 873,
+    "elapsed_s": 16.01,
+    "passed": true,
+    "in_game_light_changed": true,
+    "in_game_seat_changed": true,
+    "in_game_swim": true,
+    "in_game_reef_arch_crossed": true,
+    "wreck_manifest_via_xr_action": true,
+    "snap_degrees": 30.0,
+    "turn_eye_shift_cm": 0.0,
+    "world_units_per_metre": 100.0,
+    "investigation_focus": 0,
+    "ray_origin_cm": "X=109.000 Y=-161.844 Z=119.394",
+    "ray_direction": "X=0.000 Y=0.848 Z=-0.530"
+  },
+  "physics": {
+    "passed": true,
+    "desk_clearance_cm": 6.967,
+    "packets": 7,
+    "open_cells": 9,
+    "closed_backs": 9,
+    "shelves_swept": 4,
+    "body_travel_of_116_cm": 14.82,
+    "head_crossing_blocked": 1,
+    "head_retreat_clear": 1,
+    "held_letter_stopped_at_local_y_cm": -2.505,
+    "wall_turn_degrees": 0.0,
+    "free_turn_degrees": 90.0,
+    "reef_physics_bodies": 135,
+    "reef_surface_hits": 135,
+    "dropped_ball_rest_z_cm": 24.625,
+    "dropped_ball_speed_cm_s": 0.0
+  },
+  "guide": {
+    "passed": true,
+    "guide_route_metres": 48.38,
+    "route_stage_mask": 15,
+    "grasped_mask": 7,
+    "backs_read_mask": 7,
+    "held_label_corners_in_view": true,
+    "pinch_and_tracking_loss": 1,
+    "hidden_on_request": 1,
+    "signed_and_reloaded": 1
+  },
+  "reef_passage": {
+    "passed": true,
+    "arch_inside_width_cm_at_z43": 288.0,
+    "seabed_to_soffit_cm": 300.6,
+    "sampled_bed_relief_cm": 277.9,
+    "swim_start_y_cm": 475,
+    "swim_end_y_cm": 1710.0,
+    "wall_stopped_swimmer": true,
+    "floor_stopped_swimmer": true,
+    "crabs": 6,
+    "juvenile_fish": 15,
+    "all_skeletons_playing": true,
+    "crab_travel_cm": 117.2,
+    "fry_travel_cm": 507.5,
+    "frames": 192
+  },
+  "lamps": {
+    "passed": true,
+    "distance_cm": 202.1,
+    "first_lumens": 14.3,
+    "far_soft_did_not_reveal": 1,
+    "found_clasp": 1,
+    "strong_did_not_read_margin": 1,
+    "margin_saved": 1
+  },
+  "full_playthrough": {
+    "Wreck": {
+      "data": {
+        "passed": true,
+        "mailroom": 1,
+        "chartroom": 1,
+        "hold": 1,
+        "audio_inspect_hint_close": [
+          1,
+          1,
+          1
+        ],
+        "pinch_with_release_latch": 1,
+        "unread_clues_locked": 1,
+        "incorrect_sequence_reset": 1,
+        "saved_partial_sequence": 1,
+        "letter_archived_on_disk": 1,
+        "solid_floor": 1,
+        "brass_fall_cm": 19.25,
+        "cork_rise_cm": 18.75,
+        "gravity_cm_s2": -980.0,
+        "linked_animals": 2,
+        "world_units_per_metre": 100.0,
+        "pointer_hint_and_close": 1,
+        "open_palm_hint": 1,
+        "animal_replies": 1,
+        "lid_open_degrees": 83.0,
+        "brass_mass_kg": 1.3,
+        "float_mass_kg": 0.21,
+        "swim_test_hz": [
+          30,
+          60,
+          90
+        ],
+        "swim_total_cm": 210.668,
+        "max_travel_difference_cm": 0.0975,
+        "stopped_speed_cm_s": 0.0,
+        "swimmer_clearance_above_solid_deck_cm": 19.07,
+        "floor_query_hit": 1,
+        "deck_height_cm": 15.0,
+        "stopped_eye_height_cm": 34.07,
+        "hidden_relics_saved": 1,
+        "fish_bubble_bursts": 4,
+        "music_playing": 1,
+        "surveyed_route_points": 23,
+        "returned_via_guidance_and_signed": 1,
+        "streamed_rooms_seen_mask": 7,
+        "rooms_unloaded_after_visit_mask": 0,
+        "five_metre_before_s": 10.72,
+        "five_metre_after_s": 5.12
+      },
+      "mode": "Wreck",
+      "passed": true,
+      "wall_seconds": 40,
+      "exit_code": 0
+    },
+    "Journey": {
+      "data": {
+        "passed": true,
+        "five_nights": 5,
+        "cards": 5,
+        "tutorial_bits": 31,
+        "received_live_page": true,
+        "accept_events": 2,
+        "opening_and_end_mask": 3,
+        "elapsed_gameplay_seconds": 114.16,
+        "clock_multiplier": 24
+      },
+      "mode": "Journey",
+      "passed": true,
+      "wall_seconds": 171,
+      "exit_code": 0
+    },
+    "A": {
+      "data": {
+        "passed": true,
+        "swim_cm": 221.54,
+        "exhausted": 0.0,
+        "rest_one_second": 4.0,
+        "plankton_one_second": 12.0,
+        "school_size": 12,
+        "animated_original_placements": 20,
+        "cuttlefish_and_turtle": true,
+        "safe_grip_and_wrist": true,
+        "receive_rates_hz": [
+          30,
+          60,
+          90
+        ],
+        "single_confirmation_per_hold": true,
+        "bright_response": 0.963,
+        "dim_response": 0.288
+      },
+      "mode": "A",
+      "passed": true,
+      "wall_seconds": 79,
+      "exit_code": 0
+    },
+    "B": {
+      "data": {
+        "passed": true,
+        "swim_cm": 221.54,
+        "exhausted": 0.0,
+        "rest_one_second": 4.0,
+        "plankton_one_second": 12.0,
+        "school_size": 12,
+        "animated_original_placements": 20,
+        "cuttlefish_and_turtle": true,
+        "safe_grip_and_wrist": true,
+        "receive_rates_hz": [
+          30,
+          60,
+          90
+        ],
+        "single_confirmation_per_hold": true,
+        "bright_response": 0.963,
+        "dim_response": 0.288
+      },
+      "mode": "B",
+      "passed": true,
+      "wall_seconds": 80,
+      "exit_code": 0
+    }
+  },
+  "reloaded_final_save": true,
+  "opening_replay_check": true,
+  "desktop_launcher_tutorial_test": true,
+  "signed_apk": {
+    "package": "com.tidepost.observatory",
+    "version": "0.1.0-beta02.5",
+    "version_code": 7,
+    "arm64": [
+      "lib/arm64-v8a/libUnreal.so",
+      "lib/arm64-v8a/libopenxr_loader.so"
+    ],
+    "openxr_manifest": true,
+    "pico_vr_category": true,
+    "vulkan_manifest": true,
+    "android_signature_verified": true,
+    "signer": "C=US, O=Android, CN=Android Debug",
+    "adb_devices": []
+  },
+  "tripo_and_rigged_assets": 11,
+  "three_lod_assets": [
+    "ScarletFan",
+    "CarnationCoral",
+    "TableCoral",
+    "ReefLionfish",
+    "LyretailAnthias",
+    "BlueNudibranch",
+    "SilverGlassfish",
+    "BlueGreenChromis",
+    "LongfinBannerfish",
+    "YellowtailScad",
+    "SpottedReefGoby"
+  ],
+  "real_device_tested": false,
+  "verified_video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "format": {
+      "duration": "16.791667"
+    }
+  },
+  "mobile_shader_fallbacks": 0,
+  "windows_shader_fallbacks": 0
+}

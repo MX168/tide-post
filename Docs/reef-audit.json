@@ -1,0 +1,371 @@
+{
+  "ProofCrab": {
+    "bones": 19,
+    "seconds": 2.0,
+    "vertices": 7633,
+    "moving_bones": 18,
+    "dimensions_cm": [
+      32.48,
+      33.0,
+      26.8
+    ],
+    "ue_duration_s": 2.0,
+    "posed_to_bind_span": [
+      1.0,
+      1.0584,
+      1.0042,
+      1.0601,
+      1.0
+    ],
+    "animated_joints": [
+      "Coxa-1_0",
+      "Tarsus-1_0",
+      "Coxa-1_1",
+      "Tarsus-1_1",
+      "Coxa-1_2",
+      "Tarsus-1_2",
+      "Coxa-1_3",
+      "Tarsus-1_3",
+      "Claw-1",
+      "Coxa1_0",
+      "Tarsus1_0",
+      "Coxa1_1",
+      "Tarsus1_1",
+      "Coxa1_2",
+      "Tarsus1_2",
+      "Coxa1_3",
+      "Tarsus1_3",
+      "Claw1"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/ProofCrab/M_TP_ProofCrab.M_TP_ProofCrab"
+    ],
+    "ue_dimensions_cm": [
+      32.48,
+      33.0,
+      26.8
+    ]
+  },
+  "EchoBell": {
+    "bones": 25,
+    "seconds": 3.3333333333333335,
+    "vertices": 5053,
+    "moving_bones": 24,
+    "dimensions_cm": [
+      26.07,
+      25.44,
+      40.0
+    ],
+    "ue_duration_s": 3.333,
+    "posed_to_bind_span": [
+      1.0083,
+      1.086,
+      1.0239,
+      0.9813,
+      1.0083
+    ],
+    "animated_joints": [
+      "Rim00",
+      "OralArm00",
+      "Tendril00",
+      "Rim01",
+      "OralArm01",
+      "Tendril01",
+      "Rim02",
+      "OralArm02",
+      "Tendril02",
+      "Rim03",
+      "OralArm03",
+      "Tendril03",
+      "Rim04",
+      "OralArm04",
+      "Tendril04",
+      "Rim05",
+      "OralArm05",
+      "Tendril05",
+      "Rim06",
+      "OralArm06",
+      "Tendril06",
+      "Rim07",
+      "OralArm07",
+      "Tendril07"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/EchoBell/M_TP_EchoBell.M_TP_EchoBell"
+    ],
+    "ue_dimensions_cm": [
+      26.07,
+      25.44,
+      40.0
+    ]
+  },
+  "ClockSnail": {
+    "bones": 6,
+    "seconds": 4.0,
+    "vertices": 2131,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      10.66,
+      14.0,
+      9.84
+    ],
+    "ue_duration_s": 4.0,
+    "posed_to_bind_span": [
+      1.0285,
+      1.0157,
+      1.0012,
+      0.9824,
+      1.0285
+    ],
+    "animated_joints": [
+      "FootHeel",
+      "FootSole",
+      "Neck",
+      "Feeler-1",
+      "Feeler1"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/ClockSnail/M_TP_ClockSnail.M_TP_ClockSnail"
+    ],
+    "ue_dimensions_cm": [
+      10.66,
+      14.0,
+      9.84
+    ]
+  },
+  "PaperRay": {
+    "bones": 7,
+    "seconds": 2.6666666666666665,
+    "vertices": 3992,
+    "moving_bones": 6,
+    "dimensions_cm": [
+      24.73,
+      35.0,
+      21.3
+    ],
+    "ue_duration_s": 2.667,
+    "posed_to_bind_span": [
+      1.0,
+      0.9098,
+      0.9859,
+      1.0452,
+      1.0
+    ],
+    "animated_joints": [
+      "Wing-1",
+      "Wingtip-1",
+      "Wing1",
+      "Wingtip1",
+      "TailBase",
+      "TailTip"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/PaperRay/M_TP_PaperRay.M_TP_PaperRay"
+    ],
+    "ue_dimensions_cm": [
+      24.73,
+      35.0,
+      21.3
+    ]
+  },
+  "Shoal01": {
+    "bones": 6,
+    "seconds": 1.3333333333333333,
+    "vertices": 184,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      37.74,
+      5.27,
+      19.7
+    ],
+    "ue_duration_s": 1.333,
+    "posed_to_bind_span": [
+      0.9985,
+      0.9904,
+      0.9968,
+      0.9891,
+      0.9985
+    ],
+    "animated_joints": [
+      "Spine",
+      "Peduncle",
+      "Caudal",
+      "Pectoral-1",
+      "Pectoral1"
+    ],
+    "material": [
+      "/Game/TidePost/Life/M_ReefFish.M_ReefFish"
+    ],
+    "ue_dimensions_cm": [
+      37.74,
+      5.27,
+      19.7
+    ]
+  },
+  "Shoal02": {
+    "bones": 6,
+    "seconds": 1.6666666666666667,
+    "vertices": 897,
+    "moving_bones": 5,
+    "dimensions_cm": [
+      38.48,
+      5.55,
+      13.61
+    ],
+    "ue_duration_s": 1.667,
+    "posed_to_bind_span": [
+      0.9985,
+      0.9904,
+      0.9968,
+      0.989,
+      0.9985
+    ],
+    "animated_joints": [
+      "Spine",
+      "Peduncle",
+      "Caudal",
+      "Pectoral-1",
+      "Pectoral1"
+    ],
+    "material": [
+      "/Game/TidePost/Life/M_ReefFish.M_ReefFish"
+    ],
+    "ue_dimensions_cm": [
+      38.48,
+      5.55,
+      13.61
+    ]
+  },
+  "Starfish": {
+    "bones": 11,
+    "seconds": 6.0,
+    "vertices": 896,
+    "moving_bones": 10,
+    "dimensions_cm": [
+      40.36,
+      42.01,
+      8.04
+    ],
+    "ue_duration_s": 6.0,
+    "posed_to_bind_span": [
+      0.9975,
+      0.9989,
+      1.0013,
+      0.9987,
+      0.9975
+    ],
+    "animated_joints": [
+      "Ray0",
+      "RayTip0",
+      "Ray1",
+      "RayTip1",
+      "Ray2",
+      "RayTip2",
+      "Ray3",
+      "RayTip3",
+      "Ray4",
+      "RayTip4"
+    ],
+    "material": [
+      "/Game/TidePost/Life/M_ReefStarfish.M_ReefStarfish"
+    ],
+    "ue_dimensions_cm": [
+      40.36,
+      42.01,
+      8.04
+    ]
+  },
+  "Cuttlefish": {
+    "bones": 28,
+    "seconds": 2.6666666666666665,
+    "vertices": 2692,
+    "moving_bones": 27,
+    "dimensions_cm": [
+      17.25,
+      43.0,
+      17.92
+    ],
+    "ue_duration_s": 2.667,
+    "posed_to_bind_span": [
+      1.0,
+      0.9951,
+      0.9993,
+      1.0047,
+      1.0
+    ],
+    "animated_joints": [
+      "Head",
+      "Arm0",
+      "Curl0",
+      "Arm1",
+      "Curl1",
+      "Arm2",
+      "Curl2",
+      "Arm3",
+      "Curl3",
+      "Arm4",
+      "Curl4",
+      "Arm5",
+      "Curl5",
+      "Arm6",
+      "Curl6",
+      "Arm7",
+      "Curl7",
+      "Fin-1_0",
+      "Fin-1_1",
+      "Fin-1_2",
+      "Fin-1_3",
+      "Fin-1_4",
+      "Fin1_0",
+      "Fin1_1",
+      "Fin1_2",
+      "Fin1_3",
+      "Fin1_4"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/Cuttlefish/M_TP_Cuttlefish.M_TP_Cuttlefish"
+    ],
+    "ue_dimensions_cm": [
+      17.25,
+      43.0,
+      17.92
+    ]
+  },
+  "SeaTurtle": {
+    "bones": 9,
+    "seconds": 4.666666666666667,
+    "vertices": 4973,
+    "moving_bones": 8,
+    "dimensions_cm": [
+      77.39,
+      78.0,
+      41.06
+    ],
+    "ue_duration_s": 4.667,
+    "posed_to_bind_span": [
+      0.9982,
+      0.9962,
+      1.001,
+      1.0026,
+      0.9982
+    ],
+    "animated_joints": [
+      "Neck",
+      "Head",
+      "Foreflipper-1",
+      "Paddle-1",
+      "Hindflipper-1",
+      "Foreflipper1",
+      "Paddle1",
+      "Hindflipper1"
+    ],
+    "material": [
+      "/Game/TidePost/Tripo/SeaTurtle/M_TP_SeaTurtle.M_TP_SeaTurtle"
+    ],
+    "ue_dimensions_cm": [
+      77.39,
+      78.0,
+      41.06
+    ]
+  }
+}

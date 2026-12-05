@@ -1,0 +1,26 @@
+{
+  "original_actor_placements": 202,
+  "verified_original_transforms_models": 202,
+  "total_level_objects": 382,
+  "extra_actor_labels": [
+    "Water shaft 00",
+    "Water shaft 01",
+    "Water shaft 02",
+    "Water shaft 03",
+    "Water shaft 04",
+    "Water shaft 05",
+    "Deep blue water optics",
+    "Portside refracted key"
+  ],
+  "starboard_reef_additions": {
+    "Outer Reef sand channels": 1,
+    "Outer Reef limestone arch": 1,
+    "coral_colonies": 99,
+    "loose_rocks": 22,
+    "arch_corals": 14,
+    "Outer Reef surface caustics": 1,
+    "Outer Reef reflected skylight": 1
+  },
+  "new_cabin_investigation_actors": 33,
+  "prior_assets_still_in_place": 349
+}

@@ -1,0 +1,79 @@
+{
+  "frames_sampled": [
+    0,
+    10,
+    25,
+    51
+  ],
+  "loop_seconds": 4.0,
+  "bone_count_with_fbx_root": 25,
+  "local_rotation_deltas": {
+    "TAIL_01": 0.00174,
+    "TAIL_02": 0.008117,
+    "CAUDAL": 0.038799,
+    "LURE_01": 7.2e-05,
+    "LURE_02": 0.000215,
+    "LURE_tip": 0.000278,
+    "JAW_lower": 0.003773,
+    "GEAR_Main": 0.934597,
+    "GEAR_Middle": 0.741181,
+    "GEAR_Small": 0.804909,
+    "GEAR_Upper": 0.741181,
+    "GEAR_Vertical_A": 0.741181,
+    "GEAR_Vertical_B": 0.741181,
+    "GEAR_Vertical_C": 0.741181,
+    "GEAR_Vertical_D": 0.804909,
+    "GEAR_Vertical_Top": 0.741181,
+    "GEAR_Vertical_Low": 0.804909,
+    "EYE_R": 0.006058,
+    "EYE_L": 0.006058
+  },
+  "fish_materials": [
+    "M_MS03_Body",
+    "M_MS03_Mouth",
+    "M_MS03_Gear"
+  ],
+  "environment": "original Ship sublevel component layout",
+  "Tripo": {
+    "ClockSnail": {
+      "ue_size_cm": [
+        10.66,
+        14.0,
+        9.84
+      ],
+      "material": "/Game/TidePost/Tripo/ClockSnail/M_TP_ClockSnail.M_TP_ClockSnail"
+    },
+    "EchoBell": {
+      "ue_size_cm": [
+        26.07,
+        25.44,
+        40.0
+      ],
+      "material": "/Game/TidePost/Tripo/EchoBell/M_TP_EchoBell.M_TP_EchoBell"
+    },
+    "ProofCrab": {
+      "ue_size_cm": [
+        32.48,
+        33.0,
+        26.8
+      ],
+      "material": "/Game/TidePost/Tripo/ProofCrab/M_TP_ProofCrab.M_TP_ProofCrab"
+    },
+    "PaperRay": {
+      "ue_size_cm": [
+        24.73,
+        35.0,
+        21.3
+      ],
+      "material": "/Game/TidePost/Tripo/PaperRay/M_TP_PaperRay.M_TP_PaperRay"
+    },
+    "Stamp": {
+      "ue_size_cm": [
+        11.86,
+        11.86,
+        19.0
+      ],
+      "material": "/Game/TidePost/Tripo/Stamp/M_TP_Stamp.M_TP_Stamp"
+    }
+  }
+}
