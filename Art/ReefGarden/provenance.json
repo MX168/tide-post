@@ -1,0 +1,101 @@
+{
+  "ScarletFan": {
+    "task_id": "40356bad-75e7-42a3-a9bd-5749fa07bda4",
+    "source": "ScarletFan.png",
+    "artifact": "ScarletFan.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "CarnationCoral": {
+    "task_id": "58efb3c8-cefc-4fc4-89fb-e2bffb9aea16",
+    "source": "CarnationCoral.png",
+    "artifact": "CarnationCoral.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "TableCoral": {
+    "task_id": "6e4f94ee-0299-48a2-b435-e97243ae8e7d",
+    "source": "TableCoral.png",
+    "artifact": "TableCoral.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "ReefLionfish": {
+    "task_id": "20c06a85-0f3e-4136-90ee-78009f942774",
+    "source": "ReefLionfish.png",
+    "artifact": "ReefLionfish.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "LyretailAnthias": {
+    "task_id": "ed25bc65-6ba7-444f-9a33-ca9de3ec6fb7",
+    "source": "LyretailAnthias.png",
+    "artifact": "LyretailAnthias.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "BlueNudibranch": {
+    "task_id": "ad1f41fc-0c2a-43c6-b63c-d1c197af708b",
+    "source": "BlueNudibranch.png",
+    "artifact": "BlueNudibranch.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "SilverGlassfish": {
+    "task_id": "2de7502d-8ba8-4245-882a-793e65f84907",
+    "source": "SilverGlassfish.png",
+    "artifact": "SilverGlassfish.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "BlueGreenChromis": {
+    "task_id": "a13bac4d-8000-4995-8231-92ff8085f3e5",
+    "source": "BlueGreenChromis.png",
+    "artifact": "BlueGreenChromis.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "LongfinBannerfish": {
+    "task_id": "b1ebb4e0-b461-4314-8b50-aa9aac14b0b1",
+    "source": "LongfinBannerfish.png",
+    "artifact": "LongfinBannerfish.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "YellowtailScad": {
+    "task_id": "30d0a93b-2d14-4664-9bc4-b817b818ce7f",
+    "source": "YellowtailScad.png",
+    "artifact": "YellowtailScad.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  },
+  "SpottedReefGoby": {
+    "task_id": "92630279-6074-4cd8-a91a-9d5e9421cee1",
+    "source": "SpottedReefGoby.png",
+    "artifact": "SpottedReefGoby.glb",
+    "model": "v3.1-20260211",
+    "requested_faces": 26000,
+    "texture_quality": "detailed",
+    "pbr": true
+  }
+}

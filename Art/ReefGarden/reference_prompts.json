@@ -1,0 +1,61 @@
+[
+  {
+    "asset": "ScarletFan",
+    "reference": "cee3e7ffe21263a265ba38dffae74fae.jpg",
+    "prompt": "Generate an original realistic single-object photograph for a game photogrammetry image-to-3D pass. The supplied photograph/artwork is a habitat/colour/lifeform reference, not the layout of the deliverable. One living red-violet gorgonian sea fan colony with a short twisting woody red trunk fixed to a small irregular dark limestone attachment. A broad upright crescent of branching lace, fan slightly cupped, irregular negative spaces and many small branchlets. A few burnt-umber branch tips. Thick enough main branches for a 3D reconstruction, subtle tiny polyps. No fish or other corals. View 15 degrees off face, slight view of base. Isolate exactly one object on a seamless uniform cool neutral grey studio backdrop, broad even cross-polarized light, edge-to-edge subject detail, restrained natural colour, all tips visible, margins at least 8 percent, no pedestal, captions, labels, text, watermarks or graphic design. It must look like a real photographed marine specimen, not a painted or fantasy illustration. Square frame."
+  },
+  {
+    "asset": "CarnationCoral",
+    "reference": "8e295f647381f0edfc664e4777ea4097.jpg",
+    "prompt": "Generate an original realistic single-object photograph for a game photogrammetry image-to-3D pass. The supplied photograph/artwork is a habitat/colour/lifeform reference, not the layout of the deliverable. One compact peach and orange carnation soft coral (Dendronephthya-like). A pale warm ivory fleshy trunk splitting into eight or nine cauliflower-shaped heads with many fine coral pink and apricot polyps, lacy fine surface; one bright rusty-orange tip. A small rough grey attachment foot, no large boulder. Slightly asymmetric and leaning in a current. Show thickness and side branches. No fish or other colonies. Isolate exactly one object on a seamless uniform cool neutral grey studio backdrop, broad even cross-polarized light, edge-to-edge subject detail, restrained natural colour, all tips visible, margins at least 8 percent, no pedestal, captions, labels, text, watermarks or graphic design. It must look like a real photographed marine specimen, not a painted or fantasy illustration. Square frame."
+  },
+  {
+    "asset": "TableCoral",
+    "reference": "f217a01d1de6fa9ba64c57e74e6233ff.jpg",
+    "prompt": "Generate an original realistic single-object photograph for a game photogrammetry image-to-3D pass. The supplied photograph/artwork is a habitat/colour/lifeform reference, not the layout of the deliverable. One real tiered Acropora table coral colony, three unequal overlapping saucer-like horizontal shelves and a modest rough basal attachment. Dark sage-teal upper plates, muted amber fine tips, warmer umber corrugated undersides, numerous tiny corallites. Separate layers around forked short stalks are visible. About 80 cm wide. Studio view looking slightly down, precise silhouette and underside. No other objects or scenery. Isolate exactly one object on a seamless uniform cool neutral grey studio backdrop, broad even cross-polarized light, edge-to-edge subject detail, restrained natural colour, all tips visible, margins at least 8 percent, no pedestal, captions, labels, text, watermarks or graphic design. It must look like a real photographed marine specimen, not a painted or fantasy illustration. Square frame."
+  },
+  {
+    "asset": "ReefLionfish",
+    "reference": "cee3e7ffe21263a265ba38dffae74fae.jpg",
+    "prompt": "Generate an original realistic single-object photograph for a game photogrammetry image-to-3D pass. The supplied photograph/artwork is a habitat/colour/lifeform reference, not the layout of the deliverable. A SINGLE anatomically believable red lionfish, full body, strictly horizontal side view. Its head on the LEFT and tail on the RIGHT, real broad head, rust and ivory barred body, two fanlike translucent pectoral fins open and separated, long individually distinguishable striped dorsal rays and short brow cirri; tail continuous, fine textured wet scales. Ordinary living anatomy, dorsal side up, natural side-on neutral swimming rest pose. No seabed/coral/school. Show full outline and fins. Isolate exactly one object on a seamless uniform cool neutral grey studio backdrop, broad even cross-polarized light, edge-to-edge subject detail, restrained natural colour, all tips visible, margins at least 8 percent, no pedestal, captions, labels, text, watermarks or graphic design. It must look like a real photographed marine specimen, not a painted or fantasy illustration. Square frame."
+  },
+  {
+    "asset": "LyretailAnthias",
+    "reference": "8e295f647381f0edfc664e4777ea4097.jpg",
+    "prompt": "Generate an original realistic single-object photograph for a game photogrammetry image-to-3D pass. The supplied photograph/artwork is a habitat/colour/lifeform reference, not the layout of the deliverable. A single adult female lyretail anthias (Pseudanthias squamipinnis), finely scaled apricot-gold flanks, pale peach belly, delicate violet eye stripe and forked orange translucent tail. Head on LEFT, tail on RIGHT, swimming horizontally, perfectly level side-on composition, distinct little mouth and glossy eye. Slim fusiform body and unbroken fins with physically convincing texture. No coral, seabed or other fish. Isolate exactly one object on a seamless uniform cool neutral grey studio backdrop, broad even cross-polarized light, edge-to-edge subject detail, restrained natural colour, all tips visible, margins at least 8 percent, no pedestal, captions, labels, text, watermarks or graphic design. It must look like a real photographed marine specimen, not a painted or fantasy illustration. Square frame."
+  },
+  {
+    "asset": "BlueNudibranch",
+    "reference": [
+      "a5f2605bb96ef84ab1781318968de1ac.jpg",
+      "c227dc6ff4679f606e1045e9f9a45ae5.jpg",
+      "002c56bd2ee40c0c7a85eabc22d2a8c0.jpg"
+    ],
+    "prompt": "Photoreal natural history specimen asset photography, precisely one blue chromodorid nudibranch based on the three reference macro photos. Entire isolated animal comfortably inside frame, head facing left, tail right, slightly dorsal side three-quarter view, flattened crawling sole on an imaginary flat plane, no rocks, no water plane. Preserve its anatomy: long tender periwinkle blue mantle decorated by irregular inky navy longitudinal brushstroke lines and two anterior dark pigment spots, continuous fine creamy white ruffled margin, exactly two short ringed white-speckled upright rhinophores at its LEFT anterior end, and one posterior rosette of six delicate branched pale blue-gray feather gills at RIGHT rear. Thin rippling mantle folds, natural translucent moist micro-granular skin, no eyeballs or smile. Detailed gills clearly visible, gently angled for silhouette, narrow soft natural studio highlights, neutral mid-gray seamless background, diffuse color-corrected light, very sharp. Visual texture input for a high-end underwater exploration game image-to-3D asset. Single frame, no text, no labels or other objects."
+  },
+  {
+    "asset": "SilverGlassfish",
+    "reference": "cee3e7ffe21263a265ba38dffae74fae.jpg",
+    "prompt": "One small translucent silver reef glassfish (glass perchlet type), anatomically believable laterally flattened body, clearly defined head and big dark eye with a bright silver orbital rim, iridescent lateral stripe, translucent smoky forked tail, two delicate dorsal fins, subtle thin silvery skeleton glimpsed beneath scale layers. Dull pearl ivory abdomen. Create a premium photorealistic fish specimen reference for image-to-3D modeling for a reef like the habitat in the supplied image. Single entire fish, head LEFT, tail RIGHT, nearly pure lateral side view with a slight view of the near pectoral fin, balanced resting anatomy, crisp silhouette, individual fin rays and specular scales, fins fully visible, clean plain neutral medium-gray seamless background. Large margins around top and tail. Even neutral light, no seabed, other fish, shadows, letters, captions, grids or graphic overlays. Do not copy the composition of the habitat photo."
+  },
+  {
+    "asset": "BlueGreenChromis",
+    "reference": "8e295f647381f0edfc664e4777ea4097.jpg",
+    "prompt": "One blue-green reef chromis damselfish (Chromis viridis type), a compact oval jade cyan damselfish, finely textured overlapping iridescent scales, small blunt snout, single continuous dorsal fin and forked tail, subtle turquoise-to-seafoam color on cheeks, small translucent bluish pectoral fins, no stripes. Create a premium photorealistic fish specimen reference for image-to-3D modeling for a reef like the habitat in the supplied image. Single entire fish, head LEFT, tail RIGHT, nearly pure lateral side view with a slight view of the near pectoral fin, balanced resting anatomy, crisp silhouette, individual fin rays and specular scales, fins fully visible, clean plain neutral medium-gray seamless background. Large margins around top and tail. Even neutral light, no seabed, other fish, shadows, letters, captions, grids or graphic overlays. Do not copy the composition of the habitat photo."
+  },
+  {
+    "asset": "LongfinBannerfish",
+    "reference": "8e295f647381f0edfc664e4777ea4097.jpg",
+    "prompt": "One longfin bannerfish (Heniochus acuminatus), distinct triangular, very laterally compressed body, white base with two broad oblique jet-black bands, golden yellow rear dorsal and tail fin, extended slender white pennant trailing backwards from its fourth dorsal spine, small pointed snout and dark eye. Entire dorsal streamer visible, modest natural length. Create a premium photorealistic fish specimen reference for image-to-3D modeling for a reef like the habitat in the supplied image. Single entire fish, head LEFT, tail RIGHT, nearly pure lateral side view with a slight view of the near pectoral fin, balanced resting anatomy, crisp silhouette, individual fin rays and specular scales, fins fully visible, clean plain neutral medium-gray seamless background. Large margins around top and tail. Even neutral light, no seabed, other fish, shadows, letters, captions, grids or graphic overlays. Do not copy the composition of the habitat photo."
+  },
+  {
+    "asset": "YellowtailScad",
+    "prompt": "A single anatomically faithful yellowtail scad (Atule mate type), elongated streamlined fusiform silver fish, blue-green steel dorsum grading to reflective silver flanks, delicate amber flank sheen, narrow fast-swimming caudal peduncle and a deeply forked, yellow golden tail. Single small black opercular spot, well-defined pectoral fins, two dorsal fins, readable polished scales. Side profile while cruising. Photoreal underwater wildlife specimen reference for image-to-3D, single isolated model on plain neutral studio medium-gray background. True side view with head on LEFT, tail on RIGHT, only a slight three-quarter angle to show near pectoral fin. Entire body and all fin tips included with generous margins, accurate proportions, PBR-friendly even neutral light, detailed scale pattern. No sediment, rock, other animals, shadows, labels, text or watermark. Crisp natural history photography.",
+    "reference": "reef-habitat art direction; new isolated model reference"
+  },
+  {
+    "asset": "SpottedReefGoby",
+    "prompt": "A single small real spotted reef goby resting on its broad pectoral fins, blunt head, raised eyes, two distinct dorsal fins, elongated mottled tawny-gold body with fine dark chocolate and ivory spots and five muted cinnamon saddle bars, rounded translucent tail with delicate fine dots, visible broad splayed pectoral fins either side. Flat ventral surface, poised to perch, entire body visible. Photoreal underwater wildlife specimen reference for image-to-3D, single isolated model on plain neutral studio medium-gray background. True side view with head on LEFT, tail on RIGHT, only a slight three-quarter angle to show near pectoral fin. Entire body and all fin tips included with generous margins, accurate proportions, PBR-friendly even neutral light, detailed scale pattern. No sediment, rock, other animals, shadows, labels, text or watermark. Crisp natural history photography.",
+    "reference": "reef-habitat art direction; new isolated model reference"
+  }
+]

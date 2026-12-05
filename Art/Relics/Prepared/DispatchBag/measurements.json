@@ -1,0 +1,11 @@
+{
+  "source": "DispatchBag.glb",
+  "mesh": "SM_TP_DispatchBag",
+  "triangles": 48136,
+  "Blender_dimensions_cm": [
+    44.11,
+    56.5,
+    20.59
+  ],
+  "pivot": "base"
+}
